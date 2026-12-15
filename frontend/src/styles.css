@@ -1,0 +1,38 @@
+:root {
+  --bg: #05090b; --panel: #0d1518; --text: #e6f3f1; --muted: #7f9a97;
+  --accent: #3dffb0; --accent2: #4cc9ff; --border: #1f2d31;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: var(--text); background: var(--bg);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+a { color: var(--accent2); }
+h1, h2 { margin: 0 0 .75rem; }
+.hero h1 { font-size: 2.5rem; color: var(--accent); }
+.hero p, .muted { color: var(--muted); }
+section { margin-top: 2.5rem; }
+.card { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem; }
+.form { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.wide { grid-column: 1 / -1; }
+label { display: flex; flex-direction: column; gap: .35rem; font-size: .85rem; color: var(--muted); }
+input, textarea { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: .6rem .7rem; font: inherit; }
+fieldset { border: 1px solid var(--border); border-radius: 10px; display: grid; gap: .5rem; }
+legend { color: var(--muted); font-size: .85rem; }
+.link-row { display: grid; grid-template-columns: 1fr 2fr auto; gap: .5rem; }
+button, .button { background: var(--accent); color: #031; border: 0; border-radius: 8px; padding: .65rem 1rem; font-weight: 700; cursor: pointer; text-decoration: none; display: inline-block; text-align: center; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.ghost { background: transparent; color: var(--accent2); border: 1px solid var(--border); }
+.inline { display: flex; gap: .5rem; }
+.inline input { flex: 1; }
+.error { color: #ff4d5e; }
+.status { color: var(--accent); }
+.cards { list-style: none; padding: 0; display: grid; gap: .75rem; }
+.cards li { display: grid; gap: .4rem; }
+.cards code { font-size: .8rem; color: var(--accent2); word-break: break-all; }
+.actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+.public { display: grid; place-items: center; min-height: 100vh; }
+.profile { width: 100%; max-width: 420px; text-align: center; display: grid; gap: .75rem; }
+.avatar { width: 88px; height: 88px; margin: 0 auto; border-radius: 50%; display: grid; place-items: center; font-size: 2rem; font-weight: 800; color: #031; background: linear-gradient(135deg, var(--accent), var(--accent2)); }
+.contact { display: grid; gap: .5rem; }
+.contact a { padding: .6rem; border: 1px solid var(--border); border-radius: 8px; text-decoration: none; }
